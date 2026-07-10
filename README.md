@@ -54,7 +54,8 @@ Experienced in React, JavaScript, Tailwind CSS, Material UI,Bootstrap and modern
 <img src="https://skillicons.dev/icons?i=git" title="Git"/>
 <img src="https://skillicons.dev/icons?i=github" title="GitHub"/>
 <img src="https://skillicons.dev/icons?i=vscode" title="VS Code"/>
-
+<img src="https://skillicons.dev/icons?i=ts" title="TypeScript"/>
+<img src="https://skillicons.dev/icons?i=python" title="Python"/>
 </p>
 
 ---
