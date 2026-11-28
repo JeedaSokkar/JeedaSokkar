@@ -1,90 +1,84 @@
 <div align="center">
 
-<h1 style="font-size: 52px; font-weight: 700; text-align: center; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
-  Jeeda Sokkar
-</h1>
-<h3>Front-End Developer | Computer Systems Engineering</h3>
+# Jeeda Sokkar
 
-<p>
+### Front-End Developer | Computer Systems Engineer
+
+React.js · REST APIs · Authentication · Responsive UI
+
 <a href="https://www.linkedin.com/in/jeedasokkar">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="mailto:jeedasokkar2003@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://github.com/JeedaSokkar">
-<img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"/>
-</a>
-<!--
-<a href="https://leetcode.com/jeeda2003">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black"/>
-</a>
--->
-</p>
+📍 Qalqilya, Palestine
 
 </div>
 
 ---
 
-## About Me
+## 👩‍💻 About Me
 
-Front-End Developer passionate about building clean, responsive, and user-friendly web applications.  
-Experienced in React, JavaScript, Tailwind CSS, Material UI,Bootstrap and modern frontend development.
-
----
-
-## Tech Stack
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=html" title="HTML"/>
-<img src="https://skillicons.dev/icons?i=css" title="CSS"/>
-<img src="https://skillicons.dev/icons?i=js" title="JavaScript"/>
-<img src="https://skillicons.dev/icons?i=react" title="React"/>
-<img src="https://skillicons.dev/icons?i=tailwind" title="Tailwind"/>
-<img src="https://skillicons.dev/icons?i=bootstrap" title="Bootstrap"/>
-<img src="https://skillicons.dev/icons?i=mui" title="Material UI"/>
-
-<img src="https://skillicons.dev/icons?i=java" title="Java"/>
-<img src="https://skillicons.dev/icons?i=cpp" title="C++"/>
-<img src="https://skillicons.dev/icons?i=cs" title="C#"/>
-
-<img src="https://skillicons.dev/icons?i=git" title="Git"/>
-<img src="https://skillicons.dev/icons?i=github" title="GitHub"/>
-<img src="https://skillicons.dev/icons?i=vscode" title="VS Code"/>
-<img src="https://skillicons.dev/icons?i=ts" title="TypeScript"/>
-<img src="https://skillicons.dev/icons?i=python" title="Python"/>
-</p>
+Computer Systems Engineering student and front-end developer who builds responsive React.js applications, integrates REST APIs, and implements authentication and role-based access control.
+I also work with ASP.NET Core and SQL Server, and I'm growing toward full-stack development. I use AI tools such as Claude and Copilot in my workflow, and I always review and test the generated code.
 
 ---
 
-## GitHub Stats
+## 🛠 Tech Stack
 
-<table>
-<tr>
-<td>
+**Frontend**
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=JeedaSokkar&show_icons=true&theme=default"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,mui" />
 
-</td>
-<td>
+**Backend & Databases**
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=JeedaSokkar&layout=compact&theme=default"/>
+<img src="https://skillicons.dev/icons?i=dotnet,cs,java,cpp,mongodb" />
 
-</td>
-</tr>
-</table>
+**Tools**
 
-## Contact
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
+**Libraries:** React Query · Axios · i18next · Yup
+
+---
+
+## 🚀 Featured Projects
+
+### TalentVault: Multi-Source Resume Parsing System
+Front-end for a resume parsing and candidate management platform.
+- Authentication and role-based access for candidate and admin users
+- Integration with backend REST APIs
+- **Stack:** React.js, JavaScript, Material UI, Axios, React Query
+- 🔗 [Repository](https://github.com/JeedaSokkar/REPO-NAME)
+
+### ShopVerse: E-Commerce Platform
+Responsive e-commerce application with multi-language support.
+- API data fetching and caching with React Query
+- Multi-language UI with i18next
+- **Stack:** React.js, React Query, i18next
+- 🔗 [Repository](https://github.com/JeedaSokkar/REPO-NAME)
+
+### Math4Joy: Educational School System
+Educational platform with localization support.
+- Multi-language support with i18next
+- **Stack:** React.js, i18next
+- 🔗 [Repository](https://github.com/JeedaSokkar/REPO-NAME)
+
+---
+
+## 📚 Currently Learning
+
+- Angular
+- Software testing (manual and automated)
+- Full-stack development with ASP.NET Core
+
+---
+
+## 📫 Contact
 
 <p align="center">
-
-📧 <a href="mailto:jeedasokkar2003@gmail.com">jeedasokkar2003@gmail.com</a> •  
-🔗 <a href="https://www.linkedin.com/in/jeedasokkar">LinkedIn</a> •  
-💻 <a href="https://github.com/JeedaSokkar">GitHub</a> •  
-<!--🧠 <a href="https://leetcode.com/jeeda2003">LeetCode</a>-->
-
+📧 <a href="mailto:jeedasokkar2003@gmail.com">jeedasokkar2003@gmail.com</a> •
+🔗 <a href="https://www.linkedin.com/in/jeedasokkar">LinkedIn</a>
 </p>
