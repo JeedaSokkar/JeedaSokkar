@@ -25,7 +25,7 @@ I build both sides of web products: responsive interfaces, REST API integration,
 | **Frontend** | ![](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,mui) |
 | **Backend** | ![](https://skillicons.dev/icons?i=dotnet,cs,java,cpp) |
 | **Databases** | ![](https://skillicons.dev/icons?i=mysql,mongodb) |
-| **Tools** | ![](https://skillicons.dev/icons?i=git,github,vscode) |
+| **Tools** | ![](https://skillicons.dev/icons?i=git,github,vscode,visualstudio) |
 
 **Libraries I ship with**
 
