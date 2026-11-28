@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Jeeda Sokkar - Full-Stack Developer" width="100%"/>
+<img src="./banner.svg" alt="Jeeda Sokkar - Full-Stack Developer" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeedasokkar)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeedasokkar2003@gmail.com)
@@ -10,13 +10,13 @@
 
 <div align="center">
 
-<img src="./assets/header.svg" alt="profile.json" width="85%"/>
+<img src="./header.svg" alt="profile.json" width="85%"/>
 
 </div>
 
 I build both sides of web products: responsive interfaces, REST API integration, authentication and the role-based access rules between them. My main stack is **React.js** and **TypeScript**, and I am growing on the server side with **ASP.NET Core** and **SQL Server**. I study **Computer Systems Engineering at Palestine Technical University - Kadoorie** (class of 2026).
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./divider.svg" width="100%" alt=""/>
 
 ## Tech stack
 
@@ -38,7 +38,7 @@ I build both sides of web products: responsive interfaces, REST API integration,
 
 **AI-assisted workflow:** I plan and explore with Claude and Copilot. Nothing reaches `main` until I understand it, review it and test it.
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./divider.svg" width="100%" alt=""/>
 
 ## Featured work
 
@@ -46,7 +46,7 @@ I build both sides of web products: responsive interfaces, REST API integration,
 
 **Resume parsing and candidate management platform.** I built the frontend.
 
-<img src="./assets/auth-flow.svg" alt="Authentication and role-based access flow" width="100%"/>
+<img src="./auth-flow.svg" alt="Authentication and role-based access flow" width="100%"/>
 
 - Authentication and **role-based access** for candidate and admin users.
 - Frontend integrated with backend **REST APIs** through Axios, with server state handled by React Query.
